@@ -1,0 +1,7 @@
+.next/
+node_modules/
+out/
+.env*.local
+.DS_Store
+*.tsbuildinfo
+/Prudhvi_S_Chundru_Resume_ATS.pdf
